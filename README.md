@@ -29,10 +29,20 @@ The data is messy, and the questions are practical: **who earns what, where is t
 
 ### What the data says
 
-1. **Six salaries move the whole picture.** Six salaries are above the IQR upper fence of 87,000 UAH (two are extreme: 300,000 and 250,000). Setting them aside changes payroll by **−12%**, the average salary by **−8%**, the IT average by **−16%** and the Odesa average by **−21%**. The median (45,000) is far more stable than the average.
+1. **Six salaries move the whole picture.** With the IQR rule the upper fence is 87,000 UAH. Six salaries sit above it, and two are extreme: 300,000 (Data Analyst) and 250,000 (Recruiter). Calculating both scenarios, with and without outliers:
+   - Payroll: 7.84M → 6.92M UAH (−12%)
+   - Average salary: 51,579 → 47,390 UAH (−8%)
+   - Average salary in IT: 71,393 → 60,240 UAH (−16%)
+   - Odesa goes from the highest-paid city (64,440) to the middle of the list (50,864, third of six)
+
+   The median (45,000) is far more stable than the average.
 2. **Tenure barely affects pay.** Correlation between tenure and salary is r ≈ −0.05; the trend line is flat (−516 UAH/year with outliers, −241 without). Pay follows job title instead (median ≈ 29,000 for a Sales Representative vs 79,000 for a Finance Manager).
-3. **The gender gap is unstable, not proven.** Company-wide average pay is almost identical with outliers (women 51,420 vs men 51,439); without outliers men earn about 5% more. With only 3–11 people per group, one salary can flip a department's result (HR +47% → +14.5%, IT −58% → −8%).
-4. **Location and department gaps are mostly role mix.** Odesa has the highest average (64,440) but falls to 50,864 without outliers.
+3. **The gender gap is unstable, not proven.** Company-wide average pay is almost identical with all data (women 51,420 vs men 51,439); without outliers men earn about 5% more (47,893 vs 45,479). By department the picture flips:
+   - With all data, women in HR earn about 47% less than men, while women in IT earn about 58% more than men.
+   - Without outliers, the gaps shrink to 14.5% (HR, women earn less) and 8% (IT, women earn more).
+
+   With only 3–11 people per group, one salary can flip the conclusion, so these numbers are not evidence of unequal pay.
+4. **Location and department gaps are mostly role mix.** Odesa has the highest average (64,440) with all data, but drops to 50,864 without outliers.
 5. **Data quality is a finding in itself.** 40 spellings of 8 departments, 5 date formats, one ID shared by 3 different people, 6 invalid salaries. See [Data quality](#data-cleaning-summary).
 
 ### Recommendations
