@@ -1,5 +1,5 @@
 """
-Task 2 (cross-check in pandas): salary analysis on the cleaned data
+Task 2 (verification): the SQL analysis repeated in pandas
 
 Usage:
     python 2_analysis_pandas.py employees_cleaned.csv

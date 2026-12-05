@@ -1,5 +1,8 @@
 """
-Task 1: clean employees_raw -> employees_cleaned (pandas)
+Task 1 (verification): employees_raw -> employees_cleaned in pandas
+
+The cleaned table was built with spreadsheet formulas (Google Sheets). This script
+repeats the same cleaning rules in Python to verify that result independently.
 
 Usage:
     python 1_clean_employees.py HR_Compensation_Analysis.xlsx
